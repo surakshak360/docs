@@ -101,7 +101,7 @@ When a new case or evidence artifact is submitted, `POST /fuse` executes:
 
 The Hotspots service (`app/services/geospatial.py`) clusters spatial crime incidents:
 - Uses **Density-Based Spatial Clustering of Applications with Noise (DBSCAN)** with Earth surface Haversine metric.
-- Groups incidents within a specified radius (e.g. $\epsilon = 5\text{ km}$, $\text{min\_samples} = 2$).
+- Groups incidents within a specified radius (e.g. $\epsilon = 5\,\text{km}$, $\text{min\_samples} = 2$).
 - Computes cluster centroids, threat risk levels (`CRITICAL`, `HIGH`, `MEDIUM`), and primary crime tactics per district.
 
 ---
