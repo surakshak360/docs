@@ -90,7 +90,10 @@ When a new case or evidence artifact is submitted, `POST /fuse` executes:
 2. **Graph Correlation**: Queries historical cases sharing identical entities using Breadth-First Traversal (BFS).
 3. **Deterministic Weighted Risk Fusion**:
    $$S_{\text{overall}} = w_{\text{scam}} \cdot S_{\text{scam}} + w_{\text{vision}} \cdot S_{\text{vision}} + w_{\text{graph}} \cdot S_{\text{graph}}$$
-   *(Where $w_{\text{scam}} = 0.4$, $w_{\text{vision}} = 0.35$, $w_{\text{graph}} = 0.25$)*
+   where
+    - $w_{\text{scam}} = 0.40$
+    - $w_{\text{vision}} = 0.35$
+    - $w_{\text{graph}} = 0.25$
 
 ---
 
